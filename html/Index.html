@@ -4,16 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=f, initial-scale=1.0" />
     <title>Fast Food</title>
-    <link rel="stylesheet" href="style.css" />
-
-    <!-- font Awsome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
-      integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
+    <link rel="stylesheet" href="../CSS/style.css" />
   </head>
   <body>
     <!-- Home section -->
@@ -21,18 +12,20 @@
       <header>
         <nav class="Nav">
           <div class="div_one_nav">
-            <img src="logo.png" alt="" />
+            <img src="/logo/logo.png" alt="" />
             <h3>PASTARIO.BO</h3>
           </div>
-          <div class="div_two_in_ul">
+          <div class="div_own_in_ul">
             <ul>
               <li>MENU</li>
               <li>HOME</li>
               <li>ABOUT US</li>
               <li>GUEST</li>
             </ul>
-            <div class="null_div_in_nav"></div>
-            <img src="Generic avatar.png" alt="" class="profile_Photo" />
+            <div class="div-botton-ul">
+              <div class="null_div_in_nav"></div>
+              <img src="/logo/file logo.png" alt="" class="profile_Photo" />
+            </div>
           </div>
         </nav>
       </header>
@@ -44,7 +37,6 @@
           Book a table now
         </p>
         <button class="btn_Home">Reservation</button>
-        <img class="img_on_home" src="Picture Frame.png" alt="" />
       </div>
     </section>
 
@@ -52,28 +44,32 @@
     <section class="Secand_section">
       <div class="contaner">
         <div class="div_one">
-          <div class="icon_in_sceand_section">
-            <img src="cil_happy.png" alt="" />
-            <p><span>3640+ </span> Good Reviews</p>
+          <div class="chiled-of-div-one">
+            <div class="icon_in_sceand_section">
+              <img src="/logo/cil_happy.png" alt="" />
+              <span>3640+ <br> Good Reviews</p>
+            </div>
+            <div class="icon_in_sceand_section">
+              <img src="/logo/Vector-1.png" alt="" />
+              <p> 30+ <br>
+              Unique Dishes</p>
+            </div>
           </div>
-          <div class="icon_in_sceand_section">
-            <img src="Vector-1.png" alt="" />
-            <p><span>30+ </span>Unique Dishes</p>
-          </div>
-          <div class="icon_in_sceand_section">
-            <img src="cil_happy.png" alt="" />
-            <p><span>3640+</span> Good Reviews</p>
-          </div>
-          <div class="icon_in_sceand_section">
-            <img src="Vector-1.png" alt="" />
-            <p><span>30+</span> Unique Dishes</p>
+          <div class="chiled-of-div-one">
+            <div class="icon_in_sceand_section">
+              <img src="/logo/cil_happy.png" alt="" />
+              <p>3640+ <br> Good Reviews</p>
+            </div>
+            <div class="icon_in_sceand_section">
+              <img src="/logo/Vector-1.png" alt="" />
+              <p>30+ <br> Unique Dishes</p>
+            </div>
           </div>
         </div>
 
         <div class="div_two_in_secand_section">
-          <img class="img_in_secand_section" src="OUR JOURNEY.png" alt="" />
-          <h2>Our Journey</h2>
-          <p>
+          <h2 class="h2-and-p-in-pictuer">Our Journey</h2>
+          <p class="h2-and-p-in-pictuer">
             In a small, sunlit kitchen in the heart of Italy, two friends,
             <br />
             Marco and Sofia, were experimenting with food. Marco, a <br />
@@ -171,9 +167,9 @@
         <img src="book-div.png" alt="" />
         <div class="book_all">
           <div class="book-div">
-            <h2 class="h2-in-book" >
-              Reverse your table for an authentic dining experience in <br> Pastorito
-              Bo
+            <h2 class="h2-in-book">
+              Reverse your table for an authentic dining experience in <br />
+              Pastorito Bo
             </h2>
             <p class="p-in-book">
               Don’t miss the opportunity to indulge in the best of authentic
@@ -185,14 +181,14 @@
               special. Book your table today here.
             </p>
           </div>
-           
+
           <form action="" class="form-book">
-            <input type="text" placeholder="Your Name" class="input"/>
-            <input type="text" placeholder="1 Person" class="input " />
-            
-            <input type="" placeholder="Date"  class="input "/>
-           
-            <input type="" placeholder="Time" class="input " />
+            <input type="text" placeholder="Your Name" class="input" />
+            <input type="text" placeholder="1 Person" class="input" />
+
+            <input type="" placeholder="Date" class="input" />
+
+            <input type="" placeholder="Time" class="input" />
             <button type="submit" class="btn-in-form-book">Book Now</button>
           </form>
         </div>
@@ -200,27 +196,97 @@
     </section>
 
     <!-- login form -->
-     <section class="login-form-section">
+    <section class="login-form-section">
       <div class="conterner">
-
-        <img class="imag-in-longin-form" src="spag.png" alt="">
+        <img class="imag-in-longin-form" src="spag.png" alt="" />
         <div class="form-div">
           <form action="" class="login-form">
-            <H3>Just Say Hi!</H3>
+            <h3>Just Say Hi!</h3>
             <p>Tell us more about you and well contact you soon</p>
-            <input type="text" name="" placeholder="Your Name">
-            <input type="email" placeholder="Email" >
-            <input type="number" placeholder="Phone Number">
-            <input type="text" placeholder="Wite your message here !">
-            <button type="submit">Submit</button>
+            <div class="input-div-in-login-form">
+              <input
+                class="input-in-form1 i-l-f"
+                type="text"
+                name=""
+                placeholder="Your Name"
+              />
+              <div class="betwn-input">
+                <input
+                  class="input-in-form2 i-l-f"
+                  type="email"
+                  placeholder="Email"
+                />
+                <input
+                  class="input-in-form3 i-l-f"
+                  type="text"
+                  placeholder="Phone Number"
+                />
+              </div>
+              <input
+                class="input-in-form4 i-l-f"
+                type="text"
+                placeholder="Wite your message here !"
+              />
+              <button class="btn-in-form" type="submit">Submit</button>
+            </div>
           </form>
         </div>
-        <div class="contact-information">
 
+        <div class="contact-information">
+          <h3>Contact Information</h3>
+          <div class="in-information-in-login-form">
+            <span>JI Tatehe Lingk V 95851, Medan</span>
+            <span>Call us:0767960754</span>
+            <span>Whatsapp:0767960754</span>
+          </div>
+          <div class="i-tag-in-login-form">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-instagram"></i>
+          </div>
         </div>
       </div>
-
-     </section>
-
+    </section>
+    <!-- footer section -->
+    <section>
+      <footer>
+        <div class="lin-footer"></div>
+        <div class="continer">
+          <div class="insid">
+            <h3>Contact</h3>
+            <div class="cell-phone">
+              <i class="fa fa-phone"></i>
+              <p>0767960754</p>
+            </div>
+            <div class="localtion">
+              <i class="fa fa-location-dot"></i>
+              <p>JI Tateah Lingk V 95851,Medaban</p>
+            </div>
+            <div class="email">
+              <i class="fa fa-envelope"></i>
+              <p>yaqoobyaqoobi1126@gmail.com</p>
+            </div>
+          </div>
+          <div class="between-in-footer">
+            <p>PASTORITO. BO</p>
+            <div>
+              <i class="fa-brands fa-facebook"></i>
+              <i class="fa-brands fa-linkedin"></i>
+              <i class="fa-brands fa-instagram"></i>
+              <i class="fa-brands fa-x-twitter"></i>
+            </div>
+          </div>
+          <div class="the-end-div">
+            <ul class="last-lu">
+              <li>Home</li>
+              <li>About Us</li>
+              <li>Privacy Policy</li>
+              <li>Terms and Condition</li>
+            </ul>
+          </div>
+        </div>
+        <div class="lin-footer"></div>
+      </footer>
+    </section>
   </body>
 </html>
